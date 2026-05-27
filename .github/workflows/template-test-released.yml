@@ -3,7 +3,7 @@ name: Templates CI
 on:
   push:
     branches:
-      - main
+      - Main
   pull_request:
 
 permissions:

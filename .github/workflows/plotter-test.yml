@@ -3,7 +3,7 @@ name: Plotter CI
 on:
   push:
     branches:
-      - main
+      - Main
   pull_request:
 
 permissions:

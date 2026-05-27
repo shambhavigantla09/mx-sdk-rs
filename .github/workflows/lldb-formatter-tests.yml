@@ -3,7 +3,7 @@ name: LLDB
 on:
   push:
     branches:
-      - main
+      - Main
   pull_request:
   workflow_dispatch:
 
